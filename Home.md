@@ -15,7 +15,7 @@ origin  https://github_username@github.com/github_username/repository.git (fetch
 origin  https://github_username@github.com/github_username/repository.git (push)
 ```
 
-## Disable asking github password
+## Disable asking github password (insecure method)
 
 ```
 git remote set-url origin https://github_username:github_password@github.com/github_username/repository.git
