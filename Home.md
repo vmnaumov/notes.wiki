@@ -1,6 +1,6 @@
-# Notes #
+# Notes
 
-## Disable asking github user name ##
+## Disable asking github user name
 ```
 git remote -v
 
@@ -15,7 +15,7 @@ origin  https://github_username@github.com/github_username/repository.git (fetch
 origin  https://github_username@github.com/github_username/repository.git (push)
 ```
 
-## Disable asking github password ##
+## Disable asking github password
 
 ```
 git remote set-url origin https://github_username:github_password@github.com/vmnaumov/repository.git
@@ -26,6 +26,6 @@ origin  https://github_username:github_password@github.com/github_username/repos
 origin  https://github_username:github_password@github.com/github_username/repository.git (push)
 ```
 
-## Disable GUI password form##
+## Disable GUI password form
 
 `git config --global core.askPass ""`
